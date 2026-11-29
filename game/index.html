@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GEARWORKS — Rube Goldberg Physics Sandbox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand">⚙️ GEARWORKS <span class="tagline">a Rube Goldberg physics sandbox</span></div>
+  <label class="picker">Challenge
+    <select id="challenge-select">
+      <option value="">— Free play —</option>
+    </select>
+  </label>
+  <label class="picker">Preset
+    <select id="preset-select">
+      <option value="">— Load a scene —</option>
+    </select>
+  </label>
+  <div class="hud">
+    <span id="chain" class="hud-chip"></span>
+    <span id="parts" class="hud-chip">Parts: 0</span>
+    <span id="timer" class="hud-chip">00:00</span>
+  </div>
+  <div class="actions">
+    <button type="button" id="btn-pause">⏸️ Pause</button>
+    <button type="button" id="btn-gravity">⬇️ Gravity down</button>
+    <button type="button" id="btn-wind">🍃 Wind off</button>
+    <button type="button" id="btn-clear">🧹 Clear</button>
+    <button type="button" id="btn-sound">🔊 Sound</button>
+    <button type="button" id="btn-help">❓ Help</button>
+  </div>
+</header>
+<div id="goalbar"><span id="goal">Free play — build anything, then break it.</span></div>
+<main id="stage">
+  <aside id="toolbar" aria-label="Build tools"></aside>
+  <div id="canvas-wrap">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="toast" role="status"></div>
+    <div id="win" role="dialog" aria-label="Challenge cleared">
+      <div class="win-card">
+        <div id="win-stars">★★★</div>
+        <p id="win-text"></p>
+        <div class="win-buttons">
+          <button type="button" id="win-again">↻ Play again</button>
+          <button type="button" id="win-free">🎢 Free play</button>
+        </div>
+      </div>
+    </div>
+    <div id="help">
+      <h2>How to play</h2>
+      <p><b>Build:</b> pick a tool on the left, then drag on the bench. Balls, crates,
+      wheels and gears size with your drag; planks, funnels and conveyors follow
+      the line you draw. Click a gear twice to switch its motor on.</p>
+      <p><b>Connect:</b> springs and ropes link two parts — click the first part,
+      then the second. Pins freeze a part to the wall.</p>
+      <p><b>Chain reactions:</b> motor gears spin their neighbours, dominoes topple
+      each other, portals teleport whatever falls in, and the chain meter counts
+      every impact while the noise keeps going.</p>
+      <p><b>Challenges:</b> pick one up top. Beat the parts budget and the clock
+      for three stars.</p>
+      <p><b>Keys:</b> 1–0, P, S, R, B, N, X, E switch tools · Space pause ·
+      G flip gravity · W wind · C clear · M mute · . step once.</p>
+      <p class="fine">GEARWORKS is an original game. No network, no files beyond this folder.</p>
+    </div>
+  </div>
+</main>
+<p id="status" aria-live="polite"></p>
+<p id="hint"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
