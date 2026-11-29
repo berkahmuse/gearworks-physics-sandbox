@@ -1,6 +1,8 @@
 # GEARWORKS — Rube Goldberg Physics Sandbox
 
-[![Make.fun competition](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/c/best-physics-sandbox-game-20261129-0300)
+[![Make.fun competition](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
+[![Make.fun rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/berkahmuse/gearworks-physics-sandbox/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
+[![Make.fun reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/berkahmuse/gearworks-physics-sandbox/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
 
 An original 2D physics sandbox game that runs offline in a desktop browser.
 Build Rube Goldberg machines on a workbench — motor gears that mesh and spin
